@@ -61,7 +61,7 @@ const PAGE_PATHS: Record<NavPage, string> = {
 const PAGE_TITLES: Record<NavPage, string> = {
   home: "TinigLabs | Free Open-Source Filipino & Taglish AI Voice Studio",
   studio: "Director Studio Preview | TinigLabs",
-  voices: "13 Filipino Voices Demo | TinigLabs",
+  voices: "17 Filipino & Regional Voices Demo | TinigLabs",
   batch: "Batch Script Queue Preview | TinigLabs",
   mcp: "Connect AI Agents (MCP) | TinigLabs",
   install: "Install Locally (npx tiniglabs) | TinigLabs",
@@ -353,7 +353,7 @@ export const App: React.FC = () => {
         <div className="flex items-center justify-between gap-2 pt-0.5">
           <span
             className="px-2 py-1 rounded-md bg-[#EAE4D8]/80 border border-[#DFD8CA] text-[9.5px] font-mono text-stone-600 whitespace-nowrap"
-            title="TinigLabs v1.1 · Apache-2.0 Open-Source License"
+            title="TinigLabs v1.2 · Apache-2.0 Open-Source License"
           >
             Apache-2.0
           </span>

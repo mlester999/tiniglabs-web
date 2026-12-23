@@ -95,9 +95,10 @@ export const RunLocallyModal: React.FC<Props> = ({
               <span className="italic text-[#C84B31]">{actionLabel.toLowerCase()}</span>.
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-              You are viewing the live web showcase (all 13 Studio HD voice demos play instantly
-              here). To synthesize unlimited custom Tagalog &amp; Taglish scripts, `.srt` captions,
-              and batch queues for free on your own GPU or CPU, launch TinigLabs in 1 command:
+              You are viewing the live web showcase (all 17 Studio HD voice demos play instantly
+              here). To synthesize unlimited custom Tagalog, Bisaya, Ilonggo, Ilocano &amp;
+              Batangueño scripts, `.srt` captions, and batch queues for free on your own GPU or
+              CPU, launch TinigLabs in 1 command:
             </p>
           </div>
 
@@ -108,7 +109,7 @@ export const RunLocallyModal: React.FC<Props> = ({
                 <Terminal className="w-3.5 h-3.5 text-[#E87A5D]" />
                 <span>Windows PowerShell / macOS / Linux</span>
               </span>
-              <span className="text-emerald-400">npm v1.1.0</span>
+              <span className="text-emerald-400">npm v1.2.0</span>
             </div>
 
             <div className="flex items-center justify-between gap-2 rounded-lg bg-white/[0.07] border border-white/10 px-3.5 py-2.5">

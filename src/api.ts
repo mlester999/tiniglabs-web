@@ -78,6 +78,10 @@ function normalizeFilipinoSpeechClient(raw: string, entries: GlossaryEntry[]): s
     (_m, yr: string) => yearToSpokenEnglish(Number(yr)),
   );
   text = text.replace(/\bdiba\b/gi, (m) => (m[0] === m[0].toUpperCase() ? "Di ba" : "di ba"));
+  text = text.replace(
+    /(\S+\s+\S+)(?<![,;:!?.\-])\s+(di ba|hindi ba|tama ba|dili ba|indi bala|saan kadi|hindi ga)\s*(\?+!*)$/i,
+    "$1, $2$3",
+  );
   return text.trim();
 }
 

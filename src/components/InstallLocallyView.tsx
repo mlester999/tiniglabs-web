@@ -65,7 +65,7 @@ export const InstallLocallyView: React.FC<Props> = ({ githubStats }) => {
               className="h-7 px-2.5 rounded-lg bg-white hover:bg-[#171614] hover:text-white border border-[#DCD5C8] text-[11px] font-mono font-semibold text-[#171614] inline-flex items-center gap-1.5 transition shadow-2xs"
             >
               <Package className="w-3 h-3 text-[#C84B31]" />
-              <span>tiniglabs@1.1.0</span>
+              <span>tiniglabs@1.2.0</span>
               <ExternalLink className="w-2.5 h-2.5 opacity-60" />
             </a>
           </div>
@@ -266,7 +266,7 @@ export const InstallLocallyView: React.FC<Props> = ({ githubStats }) => {
             <p className="text-xs text-stone-700 leading-relaxed">
               <strong className="text-[#171614]">100% Commercial-Safe Apache-2.0 Stack:</strong>{" "}
               TinigLabs runs official open-source VoxCPM2-GGUF (Apache-2.0) and llama.cpp (MIT)
-              with 13 original synthetic Filipino voices. Free to monetize on FB Reels, YouTube,
+              with 17 original synthetic Filipino &amp; regional voices. Free to monetize on FB Reels, YouTube,
               TikTok, podcasts, and client work.
             </p>
           </div>

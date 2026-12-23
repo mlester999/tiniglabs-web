@@ -1,6 +1,6 @@
 {
   "name": "tiniglabs-web",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "TinigLabs Live Interactive Web Preview & Filipino AI Voice Demo Showcase (deployable to Vercel).",

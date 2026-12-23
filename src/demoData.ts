@@ -286,6 +286,90 @@ export const DEMO_VOICES: VoiceProfile[] = [
     sampleText:
       "Uy alam mo ba? May bagong trick na sobrang dali lang gawin kahit nasa bahay ka lang!",
   },
+  {
+    id: "junrey",
+    name: "Junrey Alcantara",
+    subtitle: "Bisaya / Cebuano Host",
+    category: "Regional Voices",
+    language: "Bisaya / Cebuano",
+    gender: "male",
+    ageGroup: "late 20s",
+    description:
+      "Charismatic Cebuano storyteller with crisp Visayan vowels and friendly conversational delivery built for Bisaya and Bislish Reels.",
+    defaultMastering: "story_warm",
+    defaultEmotion: "kwela",
+    audioPath: "voices/builtin/junrey.wav",
+    audioUrl: "/voices/previews/junrey.mp3",
+    avatarUrl: "/voices/avatars/junrey.webp",
+    builtin: true,
+    commercialSafe: true,
+    pinned: false,
+    sampleText:
+      "Maayong adlaw mga bai! Kabalo ba mo nga niadtong 1521, sa Sugbo mismo nagsugod ang usa sa pinakadako nga istorya sa atong kasaysayan? Grabe ka-nindot paminawon, di ba?",
+  },
+  {
+    id: "marisol",
+    name: "Marisol Lacson",
+    subtitle: "Ilonggo / Hiligaynon Host",
+    category: "Regional Voices",
+    language: "Ilonggo / Hiligaynon",
+    gender: "female",
+    ageGroup: "late 20s",
+    description:
+      "Sweet, soft, malambing Ilongga storyteller with gentle melodic Hiligaynon cadence for warm narration, vlogs, and podcasts.",
+    defaultMastering: "female_smooth",
+    defaultEmotion: "warm",
+    audioPath: "voices/builtin/marisol.wav",
+    audioUrl: "/voices/previews/marisol.mp3",
+    avatarUrl: "/voices/avatars/marisol.webp",
+    builtin: true,
+    commercialSafe: true,
+    pinned: false,
+    sampleText:
+      "Maayong adlaw sa inyo tanan. Kabalo bala kamo nga ang Iloilo ginatawag nga City of Love tungod sa katam-is sang aton panghambal? Kanami gid pamatian, indi bala?",
+  },
+  {
+    id: "nilo",
+    name: "Nilo Corpuz",
+    subtitle: "Ilocano Narrator",
+    category: "Regional Voices",
+    language: "Ilocano",
+    gender: "male",
+    ageGroup: "late 30s",
+    description:
+      "Grounded Northern Luzon baritone narrator with steady, expressive Ilocano delivery suited for heritage stories, news, and explainers.",
+    defaultMastering: "broadcast_warm",
+    defaultEmotion: "warm",
+    audioPath: "voices/builtin/nilo.wav",
+    audioUrl: "/voices/previews/nilo.mp3",
+    avatarUrl: "/voices/avatars/nilo.webp",
+    builtin: true,
+    commercialSafe: true,
+    pinned: false,
+    sampleText:
+      "Naimbag nga aldaw kadakayo amin! Ammoyo kadi nga idi tawen 1572, nabangon ti nalatak a siudad ti Vigan idiay Ilocos? Nagpintas ti pakasaritaan ti amianan, saan kadi?",
+  },
+  {
+    id: "berto",
+    name: "Berto Macatangay",
+    subtitle: "Batangueño Storyteller",
+    category: "Regional Voices",
+    language: "Batangueño / Tagalog",
+    gender: "male",
+    ageGroup: "40s",
+    description:
+      "Warm, expressive Southern Tagalog storyteller with authentic Ala Eh Batangas cadence and lively coffee-table charm.",
+    defaultMastering: "story_warm",
+    defaultEmotion: "kwela",
+    audioPath: "voices/builtin/berto.wav",
+    audioUrl: "/voices/previews/berto.mp3",
+    avatarUrl: "/voices/avatars/berto.webp",
+    builtin: true,
+    commercialSafe: true,
+    pinned: false,
+    sampleText:
+      "Ala eh, magandang araw sa inyong lahat, mga kabayan. Alam ga ninyo na dito sa Batangas, mainit pa sa kapeng barako ang ating kuwentuhan? Ay sus, pagkasarap pakinggan.",
+  },
 ];
 
 export const DEMO_EMOTIONS: EmotionPreset[] = [
@@ -352,6 +436,36 @@ export const DEMO_TEMPLATES: ScriptTemplate[] = [
     script:
       "[whisper] Alas-tres ng madaling araw... nang biglang tumahimik ang buong barangay.\n[pause 0.8]\n[suspense] Walang hangin. Walang tumatahol na aso. Tanging yabag lang sa lumang kahoy na hagdanan.\n[pause 0.7]\n[serious] Hanggang ngayon, walang makapagsabi kung ano talaga ang nangyari noong gabing iyon.",
   },
+  {
+    id: "junrey_cebu_bisaya",
+    name: "Junrey · Cebu 1521 (Bisaya)",
+    description: "Warm Cebuano / Bisaya history Reel with natural Visayan rhythm",
+    channel: "Regional · Bisaya / Cebuano",
+    defaultVoice: "junrey",
+    defaultMastering: "story_warm",
+    script:
+      "[curious] Maayong adlaw mga bai! Kabalo ba mo nga niadtong 1521, sa Sugbo mismo nagsugod ang usa sa pinakadako nga istorya sa atong kasaysayan?\n[pause 0.6]\n[amused] Abi nila ug yano ra nga isla ang ilang abtan... pero puno diay sa kultura ug bulawan!\n[pause 0.5]\n[warm] Grabe ka-nindot paminawon, di ba?",
+  },
+  {
+    id: "marisol_iloilo_ilonggo",
+    name: "Marisol · Iloilo Story (Ilonggo)",
+    description: "Soft, sweet malambing Hiligaynon narration",
+    channel: "Regional · Ilonggo / Hiligaynon",
+    defaultVoice: "marisol",
+    defaultMastering: "female_smooth",
+    script:
+      "[warm] Maayong adlaw sa inyo tanan.\n[pause 0.5]\n[curious] Kabalo bala kamo nga ang Iloilo ginatawag nga City of Love tungod sa katam-is sang aton panghambal?\n[pause 0.5]\n[warm] Kanami gid pamatian, indi bala?",
+  },
+  {
+    id: "berto_batangas_barako",
+    name: "Berto · Kapeng Barako (Batangueño)",
+    description: "Expressive Ala Eh Batangas Tagalog storytelling",
+    channel: "Regional · Batangueño",
+    defaultVoice: "berto",
+    defaultMastering: "story_warm",
+    script:
+      "[warm] Ala eh, magandang araw sa inyong lahat, mga kabayan.\n[pause 0.5]\n[curious] Alam ga ninyo na dito sa Batangas, mainit pa sa kapeng barako ang ating kuwentuhan?\n[pause 0.5]\n[amused] Ay sus, pagkasarap pakinggan.",
+  },
 ];
 
 export const FILIPINO_GLOSSARY_PRESETS: Array<Omit<GlossaryEntry, "id">> = [
@@ -409,7 +523,7 @@ export const DEMO_INTEGRATIONS: IntegrationSnippets = {
   skillsAddLocal: "npx skills add mlester999/tiniglabs --skill tiniglabs",
   tools: [
     { name: "tinig_generate_speech", desc: "Render Studio HD Tagalog/Taglish WAV/MP3 + CapCut .srt captions with Director Mode beats, emotions & pauses" },
-    { name: "tinig_list_voices", desc: "List all 13 named Filipino commercial-safe & custom voices (Arturo, Jomar, Clarisse...)" },
+    { name: "tinig_list_voices", desc: "List all 17 named Filipino & regional commercial-safe voices (Tagalog, Bisaya, Ilonggo, Ilocano, Batangueño)" },
     { name: "tinig_list_emotions", desc: "List all acting/emotion cues & Director Mode syntax" },
     { name: "tinig_preview_script", desc: "Dry-run parse a Director script into beats & duration" },
     { name: "tinig_design_voice", desc: "Create & save a new named Filipino Apache-2.0 voice from text" },
