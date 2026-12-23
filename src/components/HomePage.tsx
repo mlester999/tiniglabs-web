@@ -250,7 +250,7 @@ export const HomePage: React.FC<Props> = ({
   };
 
   const handleQuickRender = () => {
-    onOpenRunLocally("Generate Custom Scripts Locally", selectedVoice);
+    onOpenRunLocally("Generate Your Custom Script", selectedVoice);
   };
 
   const installCommand =
@@ -278,7 +278,7 @@ export const HomePage: React.FC<Props> = ({
           <div className="flex items-center gap-2 shrink-0">
             <GitHubStarPill stats={githubStats} />
             <button
-              onClick={() => onOpenRunLocally("Run TinigLabs Locally", selectedVoice)}
+              onClick={() => onOpenRunLocally("Generate Unlimited Voiceovers", selectedVoice)}
               className="h-7 px-2.5 rounded-lg bg-white hover:bg-[#171614] hover:text-white border border-[#DCD5C8] font-mono text-[10.5px] text-[#171614] flex items-center gap-1 transition cursor-pointer shrink-0"
             >
               <span>Run Locally (npx)</span>

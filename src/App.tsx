@@ -459,7 +459,7 @@ export const App: React.FC = () => {
               <div className="flex items-center gap-2 shrink-0">
                 <GitHubStarPill stats={githubStats} />
                 <button
-                  onClick={() => openRunModal("Run TinigLabs Locally")}
+                  onClick={() => openRunModal("Generate Unlimited Voiceovers")}
                   className="px-3.5 py-1.5 rounded-lg bg-[#171614] hover:bg-[#C84B31] text-xs font-medium text-white transition cursor-pointer shrink-0"
                 >
                   npx tiniglabs

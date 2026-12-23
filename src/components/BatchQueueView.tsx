@@ -83,12 +83,12 @@ export const BatchQueueView: React.FC<Props> = ({
 
   const handleEnqueueSingle = (e: React.FormEvent) => {
     e.preventDefault();
-    onRequireLocalRun("Render Overnight Batch Queues Locally");
+    onRequireLocalRun("Render Overnight Batch Queues");
   };
 
   const handleEnqueueBulk = (e: React.FormEvent) => {
     e.preventDefault();
-    onRequireLocalRun("Render Multiple Reels Overnight Locally");
+    onRequireLocalRun("Render Multiple Reels Overnight");
   };
 
   const handleTogglePause = () => {
