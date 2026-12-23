@@ -541,7 +541,7 @@ export const App: React.FC = () => {
         </div>
       </div>
 
-      {/* Persistent Studio Tape Transport Deck (Plays all 13 Filipino Studio HD Demos!) */}
+      {/* Persistent Studio Tape Transport Deck (Plays all 17 Filipino & Regional Studio HD Demos!) */}
       <WaveformPlayer
         ref={playerRef}
         track={playerTrack}

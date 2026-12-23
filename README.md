@@ -6,7 +6,7 @@ Live interactive web demo and voice showcase for **[TinigLabs](https://github.co
 
 ## What Visitors Can Do Live on This Site
 
-- **Audition all 13 Filipino & Taglish Studio HD voices** instantly in any desktop or mobile browser (Jomar Villanueva, Arturo Reyes, Marco Soriano, Clarisse Dizon, Lito Mercado, Trixie Bautista, and 7 more).
+- **Audition all 17 Filipino & regional Studio HD voices** instantly in any desktop or mobile browser across Tagalog, Taglish, Bisaya, Ilonggo, Ilocano, and Batangueño (Jomar Villanueva, Arturo Reyes, Junrey Alcantara, Marisol Lacson, Nilo Corpuz, Berto Macatangay, Clarisse Dizon, and 10 more).
 - **Explore the full TinigLabs UI & UX** (Editorial Homepage, 3D Voice Showcase, Director Studio beat cards, Batch Script Queue, Connect AI Agents MCP guide, and interactive Filipino Pronunciation Glossary).
 - **Copy `npx tiniglabs --open` in 1 click**, view live **GitHub Stars**, and jump straight to [GitHub](https://github.com/mlester999/tiniglabs) or [npm (`tiniglabs`)](https://www.npmjs.com/package/tiniglabs).
 
