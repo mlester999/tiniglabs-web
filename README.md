@@ -1,5 +1,7 @@
 # TinigLabs Web Showcase (`tiniglabs-web`)
 
+**Live site:** [https://www.tiniglabs.com](https://www.tiniglabs.com)
+
 Live interactive web demo and voice showcase for **[TinigLabs](https://github.com/mlester999/tiniglabs)**, designed for 1-click static deployment on **Vercel** (`$0/month`, zero GPU server costs).
 
 ## What Visitors Can Do Live on This Site
